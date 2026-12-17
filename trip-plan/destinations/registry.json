@@ -1,0 +1,5 @@
+{
+  "_comment": "本 skill 仓库不内置具体目的地 playbook。用户提供的目的地资料请放仓库外,不要提交回这里。",
+  "_schema_ref": "./README.md",
+  "destinations": {}
+}

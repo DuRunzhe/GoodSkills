@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 测试产物
+output/
+output-*/
+_output/
+_screenshots/
+_scratch/
+test_output/
+/tmp/test_output/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store

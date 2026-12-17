@@ -1,0 +1,13 @@
+# 每趟行程的运行产物(输出目录应在仓库外,这里是兜底)
+output/
+output-*/
+_output/
+_scratch/
+_screenshots/
+screenshots/
+map-screenshots/
+map-thumbs/
+
+# Python
+__pycache__/
+*.pyc
